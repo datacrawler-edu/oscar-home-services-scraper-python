@@ -1,0 +1,302 @@
+[
+  {
+    "recordType": "task",
+    "recordId": "task:8abd7216-a0d1-4a87-a9b5-1caa6c0d58cc:91b66d8a-8e5b-4dfb-bebc-6bd04299328c",
+    "location": {
+      "label": "Lisboa",
+      "requested": "Lisboa",
+      "locality": "Lisboa",
+      "countryCode": "PT",
+      "postalCode": null,
+      "latitude": 38.72509,
+      "longitude": -9.1498,
+      "area": "Lisboa",
+      "areaId": "8abd7216-a0d1-4a87-a9b5-1caa6c0d58cc",
+      "region": "Lisboa",
+      "country": "Portugal",
+      "currency": "EUR",
+      "currencySymbol": "€",
+      "timezone": "Europe/Lisbon"
+    },
+    "category": "laundry",
+    "categoryTitle": {
+      "en": "Laundry",
+      "es": "Lavandería",
+      "pt": "Lavandaria"
+    },
+    "task": {
+      "id": "91b66d8a-8e5b-4dfb-bebc-6bd04299328c",
+      "type": "iron_clothes_pt",
+      "baseType": "iron_clothes",
+      "category": "laundry",
+      "categoryTitle": {
+        "en": "Laundry",
+        "es": "Lavandería",
+        "pt": "Lavandaria"
+      },
+      "titles": {
+        "en": "Ironing (clothes)",
+        "es": "Planchar ropa",
+        "pt": "Engomar roupa"
+      },
+      "descriptions": {
+        "short": {
+          "en": "Impeccable clothes, no bother. We iron it for you and deliver it to your door.",
+          "es": "Ropa impecable, sin complicaciones. La planchamos por ti y te la llevamos a casa.",
+          "pt": "Roupa impecável, sem complicações. Engomamos por ti e entregamos à porta."
+        },
+        "extra": {
+          "en": "Delicate items count as 2 units (linen clothing, shirts, frilled garments, party dresses, sheets or duvet covers)",
+          "es": "Las prendas delicadas cuentan como 2 unidades (ropa de lino, camisas, prendas con volantes, vestidos de fiesta, sábanas o fundas de edredón)",
+          "pt": "Peças delicadas contam como 2 unidades (roupa de linho, camisas, peças com folhos, vestidos de festa, lençóis ou capas de edredão)"
+        },
+        "worker": {
+          "en": "Ironing service with collection and delivery of laundry.\n\nWhat's included:\n- Pick-up and delivery within 48 working hours\n- Ironing\n\nWhat is not included:\n- Wash, dry and fold clothes \n- Wash, dry and iron clothes\n\nNote:\n- Linen garments, shirts, ruffled garments, sheets and/or duvet covers are equivalent to 2 pieces.\n- You must collect the clothes at the time scheduled by the customer and guarantee delivery within 48 working hours.",
+          "es": "Servicio de planchado con recogida y entrega de ropa.\n\nQué incluye:\n- Recogida y entrega de la ropa en 48 horas laborables\n- Planchado\n\nLo que no está incluido:\n- Lavar, secar y doblar ropa\n- Lavar, secar y planchar ropa\n\nNota:\n- Las prendas de lino, camisas, prendas con volantes, sábanas y/o fundas nórdicas equivalen a 2 piezas.\n- Debe recoger la ropa a la hora prevista por el cliente y garantizar la entrega en un plazo de 48 horas laborables.",
+          "pt": "Serviço de engomadoria com recolha e entrega de roupa.\n\nO que está incluído:\n- Recolha e entrega da roupa em 48h úteis\n- Engomar as peças\n\nO que não está incluído:\n- Lavar, secar e dobrar roupa \n- Lavar, secar e engomar roupa\n\nNota:\n- Peças de roupa de linho, camisas, peças com folhos, lençóis e/ou capas de edredons equivalem a 2 unidades.\n- Deves recolher a roupa no horário agendado pelo cliente e garantir a entrega no prazo máximo de 48 horas úteis."
+        }
+      },
+      "countryId": "19bfaac0-444b-42e6-93f6-12d419545124",
+      "minBookingHours": 0,
+      "order": 297,
+      "updatedAt": "2026-07-01T08:59:59.146Z",
+      "createdAt": "2025-03-14T16:58:05.636Z"
+    },
+    "pricing": {
+      "fromPrice": 19.8,
+      "fromPriceText": "19.80",
+      "currency": "EUR",
+      "optionCount": 14,
+      "hasOptions": true,
+      "hasConfigurations": false,
+      "insurancePercentage": null
+    },
+    "options": [
+      {
+        "label": "20 pc",
+        "labelValue": "20 pc",
+        "price": 19.8,
+        "priceText": "19.80",
+        "durationSeconds": null,
+        "taskWorkerPercentage": 0.77,
+        "frequency": null,
+        "frequentPlanId": null
+      },
+      {
+        "label": "25 pc",
+        "labelValue": "25 pc",
+        "price": 24.75,
+        "priceText": "24.75",
+        "durationSeconds": null,
+        "taskWorkerPercentage": 0.77,
+        "frequency": null,
+        "frequentPlanId": null
+      },
+      {
+        "label": "30 pc",
+        "labelValue": "30 pc",
+        "price": 29.7,
+        "priceText": "29.70",
+        "durationSeconds": null,
+        "taskWorkerPercentage": 0.8,
+        "frequency": null,
+        "frequentPlanId": null
+      },
+      {
+        "label": "35 pc",
+        "labelValue": "35 pc",
+        "price": 34.65,
+        "priceText": "34.65",
+        "durationSeconds": null,
+        "taskWorkerPercentage": 0.82,
+        "frequency": null,
+        "frequentPlanId": null
+      },
+      {
+        "label": "40 pc",
+        "labelValue": "40 pc",
+        "price": 39.6,
+        "priceText": "39.60",
+        "durationSeconds": null,
+        "taskWorkerPercentage": 0.78,
+        "frequency": null,
+        "frequentPlanId": null
+      },
+      {
+        "label": "50 pc",
+        "labelValue": "50 pc",
+        "price": 49.5,
+        "priceText": "49.50",
+        "durationSeconds": null,
+        "taskWorkerPercentage": 0.75,
+        "frequency": null,
+        "frequentPlanId": null
+      },
+      {
+        "label": "60 pc",
+        "labelValue": "60 pc",
+        "price": 53.4,
+        "priceText": "53.40",
+        "durationSeconds": null,
+        "taskWorkerPercentage": 0.79,
+        "frequency": null,
+        "frequentPlanId": null
+      },
+      {
+        "label": "70 pc",
+        "labelValue": "70 pc",
+        "price": 62.3,
+        "priceText": "62.30",
+        "durationSeconds": null,
+        "taskWorkerPercentage": 0.8,
+        "frequency": null,
+        "frequentPlanId": null
+      },
+      {
+        "label": "80 pc",
+        "labelValue": "80 pc",
+        "price": 71.2,
+        "priceText": "71.20",
+        "durationSeconds": null,
+        "taskWorkerPercentage": 0.81,
+        "frequency": null,
+        "frequentPlanId": null
+      },
+      {
+        "label": "90 pc",
+        "labelValue": "90 pc",
+        "price": 80.1,
+        "priceText": "80.10",
+        "durationSeconds": null,
+        "taskWorkerPercentage": 0.81,
+        "frequency": null,
+        "frequentPlanId": null
+      },
+      {
+        "label": "100 pc",
+        "labelValue": "100 pc",
+        "price": 85.0,
+        "priceText": "85.00",
+        "durationSeconds": null,
+        "taskWorkerPercentage": 0.85,
+        "frequency": null,
+        "frequentPlanId": null
+      },
+      {
+        "label": "125 pc",
+        "labelValue": "125 pc",
+        "price": 106.25,
+        "priceText": "106.25",
+        "durationSeconds": null,
+        "taskWorkerPercentage": 0.87,
+        "frequency": null,
+        "frequentPlanId": null
+      },
+      {
+        "label": "150 pc",
+        "labelValue": "150 pc",
+        "price": 127.5,
+        "priceText": "127.50",
+        "durationSeconds": null,
+        "taskWorkerPercentage": 0.87,
+        "frequency": null,
+        "frequentPlanId": null
+      },
+      {
+        "label": "200 pc",
+        "labelValue": "200 pc",
+        "price": 166.0,
+        "priceText": "166.00",
+        "durationSeconds": null,
+        "taskWorkerPercentage": 0.88,
+        "frequency": null,
+        "frequentPlanId": null
+      }
+    ],
+    "configurations": [],
+    "content": {
+      "included": [
+        "Laundry collection",
+        "Ironing",
+        "Delivery within 48 working hours"
+      ],
+      "notIncluded": [
+        "Wash, dry and fold clothes",
+        "Wash, dry and iron clothes",
+        "Dry cleaning clothes"
+      ],
+      "idealFor": [],
+      "note": {
+        "en": "Delivery within 48 business hours.\n\nDelicate items count as 2 units (linen clothing, shirts, frilled garments, party dresses, sheets or duvet covers)",
+        "es": "Entrega dentro de las 48 horas hábiles.\n\nLas prendas delicadas cuentan como 2 unidades (ropa de lino, camisas, prendas con volantes, vestidos de fiesta, sábanas o fundas de edredón)",
+        "pt": "Entrega no prazo máximo de 48 horas úteis.\n\nPeças delicadas contam como 2 unidades (roupa de linho, camisas, peças com folhos, vestidos de festa, lençóis ou capas de edredão)"
+      },
+      "socialProofNote": {
+        "en": null,
+        "es": null,
+        "pt": null
+      }
+    },
+    "media": {
+      "photos": [
+        "https://storage.googleapis.com/oscar-storage/task_photo/iron_clothes.jpeg"
+      ],
+      "thumbnails": [
+        "https://storage.googleapis.com/oscar-storage/task_photo/iron_clothes_400w.jpeg"
+      ],
+      "icon": "https://storage.googleapis.com/oscar-storage/task_type_icon/Default.svg"
+    },
+    "flags": {
+      "available": true,
+      "suspended": false,
+      "urgent": false,
+      "popular": false,
+      "preventive": false,
+      "recent": false,
+      "two_for_one": false,
+      "pack": false,
+      "dimensional": false,
+      "weighable": false,
+      "pieces": true,
+      "seats": false,
+      "countable": false,
+      "allow_immediate": false,
+      "requires_staff_assignment": true,
+      "show_discount_tag": false
+    },
+    "prosAroundYou": [],
+    "related": {
+      "upgrade": {
+        "taskTypeId": "fb4ac15d-1796-46e0-b094-48320af11d14"
+      },
+      "upsells": [
+        {
+          "taskTypeId": "52918b7b-ef0b-4473-b570-0b50f50529fb",
+          "order": 3
+        },
+        {
+          "taskTypeId": "6e19027c-70fe-4520-b783-bf5ec859bf0b",
+          "order": 0
+        },
+        {
+          "taskTypeId": "d2fc0fa0-0406-4dc0-bba0-0adb2e1d7f62",
+          "order": 2
+        },
+        {
+          "taskTypeId": "34ffff3e-4485-45ea-871d-5ac1c055eff8",
+          "order": 4
+        },
+        {
+          "taskTypeId": "0c99aea5-955d-48ec-a8d9-454432098ed9",
+          "order": 1
+        }
+      ],
+      "crossSells": []
+    },
+    "source": {
+      "catalog": "oscar-app.com",
+      "taskPageUrl": "https://oscar-app.com/en/task/iron_clothes/8abd7216-a0d1-4a87-a9b5-1caa6c0d58cc"
+    },
+    "scrapedAt": "2026-11-30T16:04:27.605716+00:00"
+  }
+]

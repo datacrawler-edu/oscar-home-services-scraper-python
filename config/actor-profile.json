@@ -1,0 +1,146 @@
+{
+  "repository": {
+    "name": "oscar-home-services-scraper-python",
+    "description": "Python examples, JSON samples and CSV export for the OSCAR Home Services Catalog Scraper on Apify.",
+    "homepage": "https://apify.com/datascraperes/oscar-home-services-scraper?fpr=edudata",
+    "language": "Python",
+    "license": "MIT"
+  },
+  "actor": {
+    "displayName": "OSCAR Home Services Catalog Scraper (PT, ES, UK)",
+    "id": "datascraperes/oscar-home-services-scraper",
+    "storeUrl": "https://apify.com/datascraperes/oscar-home-services-scraper",
+    "apiBaseUrl": "https://api.apify.com/v2/acts/datascraperes~oscar-home-services-scraper",
+    "description": "Extract OSCAR's public home-services catalog by city, town or postal code in Portugal, Spain and the United Kingdom, with starting prices, option tiers, add-ons, descriptions and photos."
+  },
+  "affiliate": {
+    "enabled": true,
+    "parameter": "fpr=edudata",
+    "actorUrl": "https://apify.com/datascraperes/oscar-home-services-scraper?fpr=edudata",
+    "pricingUrl": "https://apify.com/pricing?fpr=edudata"
+  },
+  "platform": {
+    "apifyFreePlan": {
+      "monthlyPrepaidUsage": "$5",
+      "renewsMonthly": true,
+      "noCreditCardRequired": true,
+      "unusedCreditsExpire": true,
+      "sourceUrl": "https://apify.com/pricing?fpr=edudata"
+    }
+  },
+  "interfaces": {
+    "web": {
+      "enabled": true,
+      "inputTab": "Input",
+      "outputTab": "Dataset",
+      "runAction": "Start",
+      "primaryInput": "localities",
+      "inputLabel": "Localities",
+      "inputSummary": "Enter one or more city, town or postal-code strings, such as Lisboa, Madrid, London, 1000-001 or SW1A 1AA.",
+      "exportFormats": [
+        "JSON",
+        "CSV",
+        "Excel"
+      ]
+    },
+    "api": {
+      "enabled": true,
+      "examples": [
+        "cURL",
+        "Python",
+        "JavaScript"
+      ]
+    }
+  },
+  "seo": {
+    "primaryKeyword": "OSCAR home services scraper",
+    "secondaryKeywords": [
+      "OSCAR prices API",
+      "home services catalog data",
+      "Portugal Spain UK service prices",
+      "OSCAR catalog CSV"
+    ],
+    "topics": [
+      "apify",
+      "web-scraping",
+      "home-services",
+      "oscar",
+      "python",
+      "price-data"
+    ],
+    "longTailIntents": [
+      "How to export OSCAR service prices to CSV",
+      "How to scrape OSCAR by city or postal code",
+      "How to compare home-service prices in Portugal, Spain and the UK"
+    ]
+  },
+  "content": {
+    "readmeSectionOrder": [
+      "What this repository helps you do",
+      "Example result",
+      "Run without code",
+      "Try it with Apify's free plan",
+      "Quick start for developers",
+      "Input example",
+      "Request examples",
+      "Output fields",
+      "Common use cases",
+      "Long-tail use-case sections",
+      "FAQ",
+      "Limits and pricing",
+      "Hosted version",
+      "Responsible use",
+      "Support"
+    ],
+    "exampleFiles": [
+      "examples/python/run_oscar_catalog.py",
+      "examples/python/batch_localities.py",
+      "examples/python/export_catalog_csv.py"
+    ],
+    "faqFile": "docs/faq.md"
+  },
+  "pricing": {
+    "summary": "Pay per event for each unique OSCAR service row delivered to the Dataset. FAQ rows, suggestion rows, duplicates and failed requests are not charged. The FREE tier is $0.001 per row, with lower tier prices for higher volume.",
+    "unit": "one unique OSCAR service row",
+    "price": "$1.00 per 1,000 service rows on the FREE tier"
+  },
+  "distribution": {
+    "githubUrl": "https://github.com/datacrawler-edu/oscar-home-services-scraper-python",
+    "actorToGithubUrl": "https://github.com/datacrawler-edu/oscar-home-services-scraper-python",
+    "githubToActorUrl": "https://apify.com/datascraperes/oscar-home-services-scraper?fpr=edudata",
+    "organizationHubUrl": "https://github.com/datacrawler-edu",
+    "firstRelease": {
+      "tag": "v0.1.0",
+      "title": "Initial OSCAR catalog examples"
+    }
+  },
+  "examples": {
+    "inputFile": "data/sample-input.json",
+    "outputFile": "data/sample-output.json",
+    "csvFile": "data/sample-output.csv"
+  },
+  "measurement": {
+    "observationWindowDays": 30,
+    "githubSignals": [
+      "views",
+      "uniqueVisitors",
+      "clones",
+      "referrers",
+      "popularContent"
+    ],
+    "apifySignals": [
+      "users",
+      "runs",
+      "datasetItems",
+      "revenue"
+    ],
+    "searchChecks": [
+      "site:github.com/datacrawler-edu/oscar-home-services-scraper-python",
+      "OSCAR home services scraper python"
+    ]
+  },
+  "support": {
+    "issuesUrl": "https://github.com/datacrawler-edu/oscar-home-services-scraper-python/issues",
+    "actorSupportUrl": "https://apify.com/datascraperes/oscar-home-services-scraper?fpr=edudata"
+  }
+}
